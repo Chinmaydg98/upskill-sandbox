@@ -15,15 +15,15 @@ export const products = [
 export function getActiveNames(users) {
     return users.filter(x => x.active).toSorted((x, y) => x.id - y.id);
 }
-console.log(getActiveNames(users));
-console.log(users);
+// console.log(getActiveNames(users));
+// console.log(users);
 
 // Return a new array of products costing less than maxPrice.
 export function getAffordableProducts(products, maxPrice) {
     return products.filter(x => x.price < maxPrice);
 }
-console.log(getAffordableProducts(products, 10));
-console.log(products);
+// console.log(getAffordableProducts(products, 10));
+// console.log(products);
 
 // Return a new array with the given user's role updated.
 // Leave the original users array and objects unchanged.
@@ -38,8 +38,8 @@ export function updateUserRole(users, userId, newRole) {
     else
         return [];
 }
-console.log(updateUserRole(users, 1, 'Senior developer'));
-console.log(users);
+// console.log(updateUserRole(users, 1, 'Senior developer'));
+// console.log(users);
 
 // Return a frequency-count object for the strings in words.
 // Example: ["js", "react", "js"] -> { js: 2, react: 1 }
@@ -47,5 +47,5 @@ export function countWords(words) {
     const distinctWords = [ ...new Set(words) ];
     return distinctWords.map( x => { return { word: x, occurence: words.filter( y => y == x ).length } });
 }
-console.log(["js", "react", "js"]);
-console.log(countWords(["js", "react", "js"]));
+// console.log(["js", "react", "js"]);
+// console.log(countWords(["js", "react", "js"]));
